@@ -1,0 +1,46 @@
+.app-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.feedback-form button {
+  padding: 10px;
+  background-color: #1976d2;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: #135ba1;
+}
+
+.feedback-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.feedback-list th,
+.feedback-list td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.feedback-list th {
+  background-color: #f4f4f4;
+}
